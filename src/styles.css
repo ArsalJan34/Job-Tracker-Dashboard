@@ -1,6 +1,9 @@
 /* styles.css — full app stylesheet */
 
 /* ── Reset & base ── */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
 *,
 *::before,
 *::after {
@@ -9,10 +12,9 @@
   padding: 0;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
-
 :root {
   --font: 'Inter', sans-serif;
+  /* ... rest of your variables */
 
   --bg: #f4f6fb;
   --surface: #ffffff;
